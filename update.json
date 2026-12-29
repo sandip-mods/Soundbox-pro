@@ -3,13 +3,14 @@
   "versionName": "2.0.1",
   "force": false,
   "apkUrl": "https://github.com/sandip-mods/Soundbox-pro/releases/download/v2.0.1/SoundboxPro-v2.0.1.apk",
-  "sha256": "74baf1df01dfa5eb580d96ad9e3c00f2d637b05fbb348133874cd227625c531d",
+  "sha256": "b38cd4e63283929a8895ce1a24c1911c043891432695f509ddcedf8c7573a54e",
   "sizeBytes": 2757057,
   "releaseDate": "2026-12-29",
   "changelog": [
     "[NEW] Real Shizuku (uid 2000) execution support alongside Root",
     "[NEW] Direct launch into Deck (Sign In & Account removed) + Muviz Edge-style version footer",
     "[FIX] Full com.sandipmods.soundboxpro namespace & JNI refactor",
+    "[FIX] True AMOLED Update Screen with centered What's New dots & tag pills",
     "[PERF] Removed 24 unused legacy files (2.63 MB APK) & tuned 25 ms mic cushion for zero gaming drops"
   ]
 }
