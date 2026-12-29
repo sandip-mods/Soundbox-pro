@@ -89,7 +89,7 @@ Grab the latest release APK (`~2.63 MB`, `arm64-v8a` + `armeabi-v7a`) from the [
 
 | Build | Version | Size | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| `SoundboxPro-v2.0.1.apk` | `v2.0.1` (`201`) | `2.63 MB` | `b2925249…4a05a3a56` |
+| `SoundboxPro-v2.0.1.apk` | `v2.0.1` (`201`) | `2.63 MB` | `74baf1df…625c531d` |
 
 </div>
 
