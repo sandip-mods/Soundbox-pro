@@ -1,7 +1,7 @@
 {
-  "versionCode": 201,
+  "versionCode": 202,
   "versionName": "2.0.2",
-  "minVersionCode": 2,
+  "minVersionCode": 3,
   "force": false,
   "apkUrl": "https://github.com/sandip-mods/Soundbox-pro/releases/download/v2.0.1/SoundboxPro-v2.0.1.apk",
   "sha256": "74baf1df01dfa5eb580d96ad9e3c00f2d637b05fbb348133874cd227625c531d",
