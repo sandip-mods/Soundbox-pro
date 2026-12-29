@@ -89,7 +89,7 @@ Grab the latest release APK (`~2.83 MB`, `arm64-v8a` + `armeabi-v7a`) from the [
 
 | Build | Version | Size | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| `SoundboxPro-v2.0.0.apk` | `v2.0.0` (`2`) | `2.83 MB` | `6581d44e…13d76fa72` |
+| `SoundboxPro-v2.0.0.apk` | `v2.0.0` (`2`) | `2.83 MB` | `41ba1434…f123cc2` |
 
 </div>
 
@@ -116,8 +116,8 @@ Soundbox Pro checks [`update.json`](update.json) automatically at startup and fr
   "minVersionCode": 2,
   "force": false,
   "apkUrl": "https://github.com/sandip-mods/Soundbox-pro/releases/download/v2.0.0/SoundboxPro-v2.0.0.apk",
-  "sha256": "6581d44e36391cf76761f63c74536d73277bbe52be75e50d95f841813d76fa72",
-  "sizeBytes": 2969090,
+  "sha256": "41ba1434645d5860da926ad2936b28f3ff2a1792e2eedbb3e466eb2daf123cc2",
+  "sizeBytes": 2971287,
   "releaseDate": "2026-12-29",
   "changelog": [
     "[NEW] Online updater backed by server update.json with SHA-256 verification",
