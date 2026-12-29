@@ -18,7 +18,7 @@
 
 <br/>
 
-[**Download**](#download) · [**Features**](#features) · [**Engine**](#engine) · [**Setup**](#setup) · [**Update Channel**](#update-channel) · [**Disclaimer**](#disclaimer)
+[**Download**](#download) · [**Features**](#features) · [**Engine**](#engine) · [**Setup**](#setup) · [**Disclaimer**](#disclaimer)
 
 </div>
 
@@ -61,7 +61,7 @@
 - **Liquid Glass Taskbar** — live-tunable blur, tint alpha, rim lens, and capsule scale with automatic AMOLED / Light mode switching.
 - **Animated Studio Sliders** — glowing track fill, spring-scaled thumb halo, `dB` + `%` readout badges, and haptic feedback ticks.
 - **4-Bus Mixer** — independent `CLIP · APP · MIC · OUT` gain buses with real-time limiter headroom indicator.
-- **SHA-256 verified online updater** — checks `update.json` automatically on launch and installs verified APKs cleanly in-app.
+- **Built-in updates** — seamless in-app update checking with SHA-256 package verification.
 
     </td>
   </tr>
@@ -105,35 +105,10 @@ Grab the latest release APK (`~2.83 MB`, `arm64-v8a` + `armeabi-v7a`) from the [
 
 ---
 
-<h1><a id="update-channel"></a>Update Channel</h1>
-
-Soundbox Pro checks [`update.json`](update.json) automatically at startup and from **Settings → App Updates**.
-
-```json
-{
-  "versionCode": 2,
-  "versionName": "2.0.0",
-  "minVersionCode": 2,
-  "force": false,
-  "apkUrl": "https://github.com/sandip-mods/Soundbox-pro/releases/download/v2.0.0/SoundboxPro-v2.0.0.apk",
-  "sha256": "41ba1434645d5860da926ad2936b28f3ff2a1792e2eedbb3e466eb2daf123cc2",
-  "sizeBytes": 2971287,
-  "releaseDate": "2026-12-29",
-  "changelog": [
-    "[NEW] Online updater backed by server update.json with SHA-256 verification",
-    "[NEW] Floating menu app strip shows live launcher icons & Signal Orange theme",
-    "[FIX] Selected app audio captures cleanly at 48 kHz stereo & auto-pauses on clip play",
-    "[PERF] Animated Studio Sliders, +2.6 dB voice clarity & smooth app sidechain ducking"
-  ]
-}
-```
-
----
-
 <h1><a id="disclaimer"></a>Disclaimer</h1>
 
 > [!NOTE]
-> This repository hosts **official compiled releases and the `update.json` manifest** for Soundbox Pro. Source code is kept private. Some DRM-protected apps block Android playback capture by policy.
+> Official repository for **Soundbox Pro** by **SANDIP MOD'S**. Source code is kept private. Some DRM-protected apps block Android playback capture by policy.
 
 ---
 
