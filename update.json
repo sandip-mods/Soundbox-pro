@@ -4,8 +4,8 @@
   "minVersionCode": 2,
   "force": false,
   "apkUrl": "https://github.com/sandip-mods/Soundbox-pro/releases/download/v2.0.0/SoundboxPro-v2.0.0.apk",
-  "sha256": "e345ee67f35f5ac69535ae7e39dc75451dcc60ac29f111bf40d0725ca50132e4",
-  "sizeBytes": 2971295,
+  "sha256": "2771ea98cdaa165910ec16b533411f128d94fe5c40b8f1c5fa814d3803ef5267",
+  "sizeBytes": 2971215,
   "releaseDate": "2026-12-29",
   "changelog": [
     "[NEW] Online updater backed by server update.json with SHA-256 verification",
