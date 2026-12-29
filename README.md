@@ -23,7 +23,7 @@
 </div>
 
 > [!IMPORTANT]
-> Soundbox Pro uses Android root `AudioPolicy` routing to mix soundboard clips, selected app playback, and your physical microphone into game voice chat. Use responsibly and only where permitted. Requires Android 7.0+ (Android 11–16 recommended) and root (`su`).
+> Soundbox Pro uses Android `AudioPolicy` routing (via **Root** or **Shizuku**) to mix soundboard clips, selected app playback, and your physical microphone into game voice chat. Use responsibly and only where permitted. Requires Android 7.0+ (Android 11–16 recommended) and **Root** or **Shizuku**.
 
 ---
 
@@ -85,11 +85,11 @@
 
 <h1><a id="download"></a>Download</h1>
 
-Grab the latest release APK (`~2.83 MB`, `arm64-v8a` + `armeabi-v7a`) from the [**Releases**](https://github.com/sandip-mods/Soundbox-pro/releases) page.
+Grab the latest release APK (`~2.63 MB`, `arm64-v8a` + `armeabi-v7a`) from the [**Releases**](https://github.com/sandip-mods/Soundbox-pro/releases) page.
 
 | Build | Version | Size | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| `SoundboxPro-v2.0.0.apk` | `v2.0.0` (`2`) | `2.83 MB` | `2771ea98…3ef5267` |
+| `SoundboxPro-v2.0.1.apk` | `v2.0.1` (`201`) | `2.63 MB` | `b2925249…4a05a3a56` |
 
 </div>
 
@@ -98,7 +98,7 @@ Grab the latest release APK (`~2.83 MB`, `arm64-v8a` + `armeabi-v7a`) from the [
 <h1><a id="setup"></a>Setup</h1>
 
 1. Download and install the latest **`SoundboxPro-v*.apk`** from [**Releases**](https://github.com/sandip-mods/Soundbox-pro/releases).
-2. Open **Soundbox Pro**, grant **Root (`su`)** access when prompted, and sign in.
+2. Open **Soundbox Pro**, choose **Root** or **Shizuku** in **Settings → Root & Execution**, and grant access when prompted.
 3. Grant the required permissions in **Settings → Permissions** (`Microphone`, `Overlay`, `Notifications`, `Audio Files`).
 4. Import your audio clips from **Deck → + Import**, and add any music/media app from **Deck → Add App**.
 5. Launch the **Floating Menu**, connect routing, and toggle **Live** + your selected app icon inside any game.
