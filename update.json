@@ -1,0 +1,16 @@
+{
+  "versionCode": 2,
+  "versionName": "2.0.0",
+  "minVersionCode": 2,
+  "force": false,
+  "apkUrl": "https://github.com/sandip-mods/Soundbox-pro/releases/download/v2.0.0/SoundboxPro-v2.0.0.apk",
+  "sha256": "ddd530bcabed8f7d2becfea7b66c1fca602245f597ea324749424ee7aac95082",
+  "sizeBytes": 2984338,
+  "releaseDate": "2026-12-29",
+  "changelog": [
+    "[NEW] Online updater backed by server update.json with SHA-256 verification",
+    "[NEW] Floating menu app strip shows live launcher icons & Signal Orange theme",
+    "[FIX] Selected app audio captures cleanly at 48 kHz stereo & auto-pauses on clip play",
+    "[PERF] Animated Studio Sliders, +2.6 dB voice clarity & smooth app sidechain ducking"
+  ]
+}
