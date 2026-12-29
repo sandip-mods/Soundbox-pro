@@ -29,7 +29,7 @@
 
 <div align="center">
 
-<img src="docs/media/banner.png" alt="Soundbox Pro" width="100%" />
+<img src="docs/media/banner-showcase.png" alt="Soundbox Pro" width="100%" />
 
 <h1><a id="features"></a>Features</h1>
 
