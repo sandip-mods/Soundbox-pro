@@ -67,6 +67,10 @@
   </tr>
 </table>
 
+<br/>
+
+<img src="docs/media/app.gif" alt="Soundbox Pro walkthrough — Deck, Mixer & Settings" width="32%" />
+
 </div>
 
 ---
