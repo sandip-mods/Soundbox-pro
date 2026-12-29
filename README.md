@@ -38,10 +38,10 @@
     <td width="50%" valign="top">
 
 #### Real-time Audio Engine
-- **Native C++ DSP (`soundbox_dsp.so`)** — strict lock-free SPSC rings (`50/20 ms`) with zero allocations on the audio thread.
+- **Native C++ DSP (`soundbox_dsp.so`)** — strict lock-free SPSC rings (`40/20 ms` prefill cushions, `100 ms` capture buffers, click-free decay concealment) with zero allocations on the audio thread.
 - **Native MP3 decoder (`dr_mp3`)** — 48 kHz stereo decode straight into a RAM ring for instant zero-lag clip triggers.
-- **Voice-priority sidechain ducking** — smoothly ducks background app audio by `-7.5 dB` when you speak, with `+2.6 dB` speech clarity boost and a `90 Hz` rumble high-pass filter.
-- **Transparent `tanh ±29k` limiter** — keeps overlapping peaks crisp with zero clipping or game AGC pumping.
+- **Flat 48 kHz studio mix** — clean parallel voice + app audio locked to exact Mixer slider levels (zero ducking/boost pumping fighting game NS/AGC/AEC) with a `90 Hz` rumble high-pass filter.
+- **Stereo-linked `tanh ±26.5k` limiter** — keeps overlapping peaks crisp with zero phase distortion, clipping, or crackle.
 
 #### Selected App Audio Capture
 - **UID loopback mix (`0x3` render + capture)** — pick YouTube Music, Spotify, VLC, Telegram, or any installed app directly from **Add App**.
@@ -61,7 +61,7 @@
 - **Liquid Glass Taskbar** — live-tunable blur, tint alpha, rim lens, and capsule scale with automatic AMOLED / Light mode switching.
 - **Animated Studio Sliders** — glowing track fill, spring-scaled thumb halo, `dB` + `%` readout badges, and haptic feedback ticks.
 - **4-Bus Mixer** — independent `CLIP · APP · MIC · OUT` gain buses with real-time limiter headroom indicator.
-- **Built-in updates** — seamless in-app update checking with SHA-256 package verification.
+- **Built-in updates** — true AMOLED update modal with centered release notes and SHA-256 package verification.
 
     </td>
   </tr>
@@ -93,7 +93,7 @@ Grab the latest release APK (`~2.63 MB`, `arm64-v8a` + `armeabi-v7a`) from the [
 
 | Build | Version | Size | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| `SoundboxPro-v2.0.1.apk` | `v2.0.1` (`201`) | `2.63 MB` | `74baf1df…625c531d` |
+| `SoundboxPro-v2.0.2.apk` | `v2.0.2` (`202`) | `2.63 MB` | `99f76c5f…f8d430dd` |
 
 </div>
 
